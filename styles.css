@@ -1,0 +1,157 @@
+:root {
+    --bg-primary: #f4f6f9;
+    --bg-sidebar: #1e1e2f;
+    --text-main: #333;
+    --text-light: #888;
+    --white: #ffffff;
+    --accent: #4e73df;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR STYLES */
+.sidebar {
+    width: 260px;
+    background-color: var(--bg-sidebar);
+    color: var(--white);
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo h2 {
+    font-size: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.nav-menu a {
+    color: #a3a3c2;
+    text-decoration: none;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s;
+}
+
+.nav-menu a:hover, .nav-menu a.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+}
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 1;
+    padding: 2rem;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.welcome-text p {
+    color: var(--text-light);
+}
+
+.user-profile span {
+    font-size: 2.5rem;
+    color: var(--accent);
+    cursor: pointer;
+}
+
+/* GRID DE TARJETAS (RESPONSIVE) */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.card-icon {
+    padding: 0.8rem;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-icon span { font-size: 1.8rem; }
+
+/* Colores de los íconos */
+.blue { background-color: #e8f0fe; color: #1a73e8; }
+.green { background-color: #e6f4ea; color: #137333; }
+.orange { background-color: #fce8e6; color: #c5221f; }
+.purple { background-color: #f3e5f5; color: #8e24aa; }
+
+.card-info h3 {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+.card-info p {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.placeholder-box {
+    background-color: var(--white);
+    border: 2px dashed #ccc;
+    padding: 3rem;
+    border-radius: 12px;
+    text-align: center;
+    color: var(--text-light);
+}
+
+/* RESPONSIVE DESIGN PARA MÓVILES */
+@media (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        padding: 1rem;
+    }
+    .logo { margin-bottom: 1rem; text-align: center; }
+    .nav-menu { flex-direction: row; justify-content: space-around; }
+    .main-content { padding: 1rem; }
+}

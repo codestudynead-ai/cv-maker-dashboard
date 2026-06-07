@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Maker - Dashboard</title>
+    <!-- Iconos de Google Font para que se vea profesional -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <!-- 1. BARRA LATERAL (Sidebar) -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>CV<span>Maker</span></h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="active"><span class="material-symbols-outlined">dashboard</span> Inicio</a>
+                <a href="#"><span class="material-symbols-outlined">description</span> Mis Currículums</a>
+                <a href="#"><span class="material-symbols-outlined">workspace_premium</span> Plantillas</a>
+                <a href="#"><span class="material-symbols-outlined">settings</span> Configuración</a>
+            </nav>
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="main-content">
+            <!-- 2. ENCABEZADO (Header) -->
+            <header class="main-header">
+                <div class="welcome-text">
+                    <h1>¡Hola, Desarrollador!</h1>
+                    <p>Bienvenido de vuelta a tu panel.</p>
+                </div>
+                <div class="user-profile">
+                    <span class="material-symbols-outlined">account_circle</span>
+                </div>
+            </header>
+
+            <!-- 3. SECCIÓN DE TARJETAS (4 Cards de Estadísticas) -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="card-icon blue"><span class="material-symbols-outlined">article</span></div>
+                    <div class="card-info">
+                        <h3>Total CVs</h3>
+                        <p id="total-cvs">12</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="card-icon green"><span class="material-symbols-outlined">visibility</span></div>
+                    <div class="card-info">
+                        <h3>Vistas Totales</h3>
+                        <p id="total-views">348</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="card-icon orange"><span class="material-symbols-outlined">download</span></div>
+                    <div class="card-info">
+                        <h3>Descargas PDF</h3>
+                        <p id="total-downloads">89</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="card-icon purple"><span class="material-symbols-outlined">star</span></div>
+                    <div class="card-info">
+                        <h3>Premium Status</h3>
+                        <p>Activo</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ESPACIO PARA TRABAJO FUTURO -->
+            <section class="content-body">
+                <div class="placeholder-box">
+                    <p>Aquí se listarán los currículums recientes o gráficos de rendimiento.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
